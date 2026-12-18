@@ -8,6 +8,7 @@ TEXT = (
 
 
 def main() -> None:
+    assert 1 <= len(TEXT) <= 140 and "\n" not in TEXT
     out = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
     try:
         out.mkdir(parents=True, exist_ok=True)
